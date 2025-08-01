@@ -1,0 +1,6 @@
+{
+  "youtube_api_key": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "openai_api_key": "sk-or-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "openai_base_url": "https://openrouter.ai/api/v1",
+  "openai_model": "mistralai/mistral-7b-instruct"
+}
