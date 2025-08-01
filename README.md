@@ -29,7 +29,7 @@ A real-time chatbot for YouTube livestreams using OpenAI and Google APIs. It lis
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/
+git clone https://github.com/Vishal778a/AIChatBotYouTube.git
 cd youtube-livestream-chatbot
 Flask
 openai
