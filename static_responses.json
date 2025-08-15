@@ -1,0 +1,5 @@
+{
+    "^(hi|hello|hey)$": "Hi there! 👋",
+    "(what'?s|whats|ur|your) name": "I'm your friendly livestream AI bot.",
+    "help": "Type !ask followed by your question to chat with me updated."
+}
